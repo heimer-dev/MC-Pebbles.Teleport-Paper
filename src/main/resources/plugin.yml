@@ -1,0 +1,15 @@
+name: Pebbles-Teleport
+version: '${project.version}'
+main: de.pebbles.teleport.PebblesTelepotPlugin
+api-version: '1.21'
+description: TPA und RTP Plugin für Pebbles
+
+commands:
+  tpa:
+    description: Sendet eine Teleportanfrage an einen Spieler
+    usage: /tpa <Spieler>
+    aliases: [plitsch, tpaccept, tpadeny]
+  wild:
+    description: Teleportiert dich an einen zufälligen Ort
+    usage: /wild
+    aliases: [rtp, platsch]
